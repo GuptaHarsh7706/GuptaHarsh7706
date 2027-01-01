@@ -1,58 +1,106 @@
+<h1 align="center">Hi 👋, I'm Harsh Gupta</h1>
+<h3 align="center">Quantitative Researcher | Systematic Trading | Statistical Modeling</h3>
 
-<h1 align="center">Hi! 👋, I'm Harsh Gupta</h1>
-<h3 align="center">An Engineering Undergraduate exploring the oasis of software technologies</h3>
+<p align="center">
+  <a href="https://www.linkedin.com/in/harshsgupta/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/GuptaHarsh7706" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  &nbsp;
+  <a href="mailto:guptaaa.harshh@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
-- 📫 How to reach me **guptaaa.harshh@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<div style="display:flex; " align="left">
-  <a href="https://www.linkedin.com/in/harsh-gupta-795896303/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height:40px width:40px></a>
-  <a href="https://leetcode.com/u/GuptaHarsh7706/" target="_blank"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" height:40px width:40px></a>
-</div>
+<p align="center">
+  Quantitative researcher focused on systematic strategies, statistical arbitrage, and robust portfolio construction.<br>
+  Passionate about market microstructure, factor modeling, and turning research into production-ready systems.
+</p>
 
-<h3 align="left">My Skills</h3>
-<div  style="display:flex;" align="left">
-  <h4 align="left">Programming Languages</h4>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" height:40px width:40px>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" height:40px width:40px>
-  <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" height:40px width:40px>
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" height:40px width:40px >
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height:40px width:40px>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" height:40px width:40px>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" height:40px width:40px>
-</div>
+- 🌱 Currently exploring **regime detection, alternative data signals & hierarchical risk parity**
+- 💬 Ask me about **statistical arbitrage, factor models, market microstructure, portfolio optimization**
+- 📫 Reach me at **guptaaa.harshh@gmail.com**
+- ⚡ Fun fact: **I find beauty in clean residual plots and robust Sharpe ratios**
 
-<div style="display:flex;" align="left">
-<h4 align="left">Framewroks & Libraries</h4>
-<img src="https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white" height:40px width:40px>
-<img src="https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white" height:40px width:40px>
-<img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" height:40px width:40px>
-<img src="https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white" height:40px width:40px>
-</div>
+---
 
-<div style="display:flex;" align="left">
-  <h4 align="left">VCS</h4>
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" height:40px width:40px>
-  <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" height:40px width:40px>
-</div>
+### Languages
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white" alt="Julia"/>
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB"/>
+</p>
 
+### Core Libraries & Frameworks
 
-<div style="display:flex;" align="left">
-  <h4 align="left">Databases</h4>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" height:40px width:40px>
-  <img src="https://img.shields.io/badge/Sqlite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" height:40px width:40px>
-  <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" height:40px width:40px>
-  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" height:40px width:40px>
-</div>
+<p align="left">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
+  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy"/>
+  <img src="https://img.shields.io/badge/statsmodels-2C2C2C?style=for-the-badge&logo=python&logoColor=white" alt="statsmodels"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge&logo=xgboost&logoColor=white" alt="XGBoost"/>
+  <img src="https://img.shields.io/badge/LightGBM-A0C4E2?style=for-the-badge&logo=lightgbm&logoColor=black" alt="LightGBM"/>
+</p>
 
-<div style="display:flex;" align="left">
-  <h4 align="left">ML/DL</h4>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" height:40px width:40px>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" height:40px width:40px>
-  <img src="https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white" height:40px width:40px>
-  <img src="https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white" height:40px width:40px>
-  <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" height:40px width:40px>
-  <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" height:40px width:40px>
-  
-</div>
+### Quant & Finance Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/QuantLib-000000?style=for-the-badge&logo=python&logoColor=white" alt="QuantLib"/>
+  <img src="https://img.shields.io/badge/cvxpy-1E90FF?style=for-the-badge&logo=python&logoColor=white" alt="cvxpy"/>
+  <img src="https://img.shields.io/badge/empyrical-2E8B57?style=for-the-badge&logo=python&logoColor=white" alt="empyrical"/>
+  <img src="https://img.shields.io/badge/pyfolio-4B0082?style=for-the-badge&logo=python&logoColor=white" alt="pyfolio"/>
+  <img src="https://img.shields.io/badge/TA--Lib-FF4500?style=for-the-badge&logo=python&logoColor=white" alt="TA-Lib"/>
+  <img src="https://img.shields.io/badge/arch-8B0000?style=for-the-badge&logo=python&logoColor=white" alt="arch"/>
+</p>
+
+### Infrastructure & Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white" alt="Kafka"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX"/>
+</p>
+
+---
+
+### Research Focus
+
+| Area                      | Topics                                              |
+|---------------------------|-----------------------------------------------------|
+| **Alpha Research**        | Statistical arbitrage, mean-reversion, momentum     |
+| **Market Microstructure** | Order book dynamics, liquidity, adverse selection   |
+| **Portfolio Construction**| Risk parity, HRP, constrained optimization          |
+| **Machine Learning**      | Feature engineering, regime detection, forecasting  |
+| **Risk Management**       | Factor models, stress testing, drawdown control     |
+
+---
+
+### GitHub Stats
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=GuptaHarsh7706&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuptaHarsh7706&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
+
+---
+
+<p align="center">
+  <i>“Research is the process of going up alleys to see if they are blind.”</i><br>
+  — Marston Bates
+</p>
